@@ -1,0 +1,36 @@
+# Build folders
+build/
+Build/
+bin/
+obj/
+out/
+
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+
+# Debug files
+*.pdb
+*.ilk
+
+# Windows shortcuts
+*.lnk
+
+# VS Code
+.vscode/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# OS files
+.DS_Store
+Thumbs.db
